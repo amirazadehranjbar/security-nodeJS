@@ -1,0 +1,25 @@
+import React from "react";
+export default function Nav({username}) {
+  return (
+    <React.Fragment>
+    <link rel="stylesheet" href="style.css" />
+    <nav>
+      <a href="/">Example App</a>
+    {
+      username
+        ? 
+            <form action="/logout" method="post">
+              <button type="submit">Logout</button>
+            </form>
+          
+        : 
+            <div>
+              <a href="/login">Login / Register</a>
+              
+            </div>
+        
+    }
+    </nav>
+    </React.Fragment>
+  );
+}

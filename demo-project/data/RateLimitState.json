@@ -1,0 +1,38 @@
+[
+  {
+    "id": "ip:::ffff:127.0.0.1",
+    "state": "{\"value\":9,\"timestamp\":1679064357048}"
+  },
+  {
+    "id": "global:global",
+    "state": "{\"value\":99,\"timestamp\":1679345666316}"
+  },
+  {
+    "id": "passwordless:create_ip_::1",
+    "state": "{\"value\":18,\"timestamp\":1761110614621}"
+  },
+  {
+    "id": "passwordless:validate_ip_::1",
+    "state": "{\"value\":18,\"timestamp\":1761110628424}"
+  },
+  {
+    "id": "ip:::1",
+    "state": "{\"value\":9,\"timestamp\":1679345666301}"
+  },
+  {
+    "id": "user:faradars@faradars.org",
+    "state": "{\"value\":2,\"timestamp\":1679345192106}"
+  },
+  {
+    "id": "passwordless:create_ip_::ffff:127.0.0.1",
+    "state": "{\"value\":17,\"timestamp\":1679346094542}"
+  },
+  {
+    "id": "passwordless:user_faradars2@faradars.org",
+    "state": "{\"value\":1,\"timestamp\":1659988755589}"
+  },
+  {
+    "id": "passwordless:validate_ip_::ffff:127.0.0.1",
+    "state": "{\"value\":16,\"timestamp\":1679346106758}"
+  }
+]
